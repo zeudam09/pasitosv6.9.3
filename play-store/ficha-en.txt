@@ -1,0 +1,38 @@
+NAME (max 30):
+Pasitos: Step Counter
+
+SHORT DESCRIPTION (max 80):
+Count your steps, keep your streak and learn nutrition with a gradual plan.
+
+FULL DESCRIPTION (max 4000):
+Pasitos is a simple step counter with no account: open the app and it starts counting, even with the app closed.
+
+WHAT YOU CAN DO
+• Count your steps every day in the background, automatically.
+• See your progress toward your daily goal in a clear ring.
+• Keep your streak of consecutive days. Tough day? Use a rest day (2 per month) and your streak stays alive.
+• Review your history and records: best day, best week and more.
+• Earn badges: first goal, perfect week, 100,000 steps, 1 million steps and more.
+• Calculate a gradual step plan based on your age and activity level: start where you are and add a little each week. Based on published research.
+• Smart goal: your goal adjusts on its own based on how your previous week went.
+• Use the app in English or Spanish.
+
+PLAN AND FOOD (free)
+A step plan with sliders, a calorie calculator for your foods and nutrition tips with scientific sources.
+
+PREMIUM (monthly subscription, cancel any time)
+No ads, your own daily goal, a plan that fits you, weekly stats, 4 rest days a month, your choice of app color, an interactive menu (classic, veggie or protein), a shopping list with checkboxes and a 4-week challenge.
+
+PRIVACY
+• Your steps, plan and health data stay on your phone.
+• No account needed.
+• The free version shows Google AdMob ads; no health or step data is sent to them.
+• Delete all your data with one button inside the app.
+
+PERMISSIONS
+Pasitos uses the physical activity permission to read your phone's step sensor and shows a notification while it counts in the background. You can stop counting at any time.
+
+IMPORTANT NOTICE
+Pasitos and its nutrition content are for educational and informational purposes only. They are not medical or dietary advice and do not replace a health professional. Steps and calories are approximate. If you have a health condition, talk to a professional before increasing your activity or changing your diet.
+
+Walk a little more today. Little steps add up.

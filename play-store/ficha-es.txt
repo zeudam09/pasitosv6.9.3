@@ -1,0 +1,38 @@
+NOMBRE (máx. 30):
+Pasitos: contador de pasos
+
+DESCRIPCIÓN BREVE (máx. 80):
+Cuenta tus pasos, cuida tu racha y aprende nutrición con un plan gradual.
+
+DESCRIPCIÓN COMPLETA (máx. 4000):
+Pasitos es un contador de pasos simple y sin cuentas: abres la app y empieza a contar, incluso con la app cerrada.
+
+QUÉ PUEDES HACER
+• Contar tus pasos de cada día en segundo plano, de forma automática.
+• Ver tu progreso hacia la meta diaria en un anillo claro.
+• Mantener tu racha de días seguidos. ¿Un día difícil? Usa un día de descanso (2 al mes) y tu racha sigue viva.
+• Revisar tu historial y tus récords: mejor día, mejor semana y más.
+• Ganar insignias: primera meta, semana perfecta, 100.000 pasos, 1 millón de pasos y más.
+• Calcular un plan de pasos gradual según tu edad y tu nivel de actividad: empiezas donde estás y subes un poco cada semana. Basado en estudios publicados.
+• Meta inteligente: la meta se ajusta sola según cómo te fue la semana anterior.
+• Usar la app en español o en inglés.
+
+PLAN Y COMIDA (gratis)
+Plan de pasos con deslizadores, calculadora de calorías con tus alimentos y consejos de nutrición con fuentes científicas.
+
+PREMIUM (suscripción mensual, cancela cuando quieras)
+Sin anuncios, tu propia meta diaria, plan a tu medida, estadísticas de tu semana, 4 días de descanso al mes, color de la app a tu gusto, menú interactivo (clásico, veggie o proteína), lista de compras con casillas y reto de 4 semanas.
+
+PRIVACIDAD
+• Tus pasos, tu plan y tus datos de salud se quedan en tu teléfono.
+• No necesitas cuenta.
+• La versión gratuita muestra anuncios de Google AdMob; no se les envía ningún dato de salud ni de pasos.
+• Puedes borrar todos tus datos con un botón dentro de la app.
+
+PERMISOS
+Pasitos usa el permiso de actividad física para leer el sensor de pasos de tu teléfono y muestra una notificación mientras cuenta en segundo plano. Puedes detener el conteo cuando quieras.
+
+AVISO IMPORTANTE
+Pasitos y su contenido de nutrición son solo educativos e informativos. No son consejo médico ni dietético y no sustituyen a un profesional de la salud. Los pasos y las calorías son aproximados. Si tienes una condición de salud, consulta a un profesional antes de aumentar tu actividad o cambiar tu alimentación.
+
+Camina un poquito más hoy. Pasito a pasito.
